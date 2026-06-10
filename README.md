@@ -133,3 +133,4 @@ conservées et flaguées), champs quotés contenant virgules et guillemets.
 >   **265+ anomalies détectées** (stocks négatifs, doublons de facture, dérives de CA).
 > - Validé le dispositif par un **dossier de tests SQL de 6 scénarios** (injection
 >   d'anomalies, rejets bloquants journalisés, idempotence), versionné sous Git.
+# Dashboard-e-commerce
