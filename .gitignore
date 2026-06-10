@@ -1,0 +1,9 @@
+# Données sources (41 Mo, dataset public Kaggle — lien dans le README)
+data/*.csv
+
+# Instructions de session IA
+CLAUDE.md
+.claude/
+
+# macOS
+.DS_Store
