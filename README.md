@@ -5,7 +5,13 @@ Socle analytique PostgreSQL complet sur une base e-commerce réelle
 avec modèle en étoile, ETL SQL idempotent, vues matérialisées de reporting et
 framework de contrôles qualité en PL/pgSQL (triggers + batch quotidien).
 
-**Stack : PostgreSQL 15 · PL/pgSQL · ETL SQL-first · Git**
+**Stack : PostgreSQL 15 · PL/pgSQL · ETL SQL-first · Git · Next.js (dashboard)**
+
+**🔗 Démo live : <https://ecom-analytics-dashboard-black.vercel.app>**
+(dashboard Next.js 16 + shadcn/ui dans [`dashboard/`](dashboard), déployé sur Vercel,
+branché sur la base migrée vers Neon — requêtes en lecture seule servies par les
+vues matérialisées : vue exécutive, reporting CA, tops produits/clients,
+monitoring qualité en continu)
 
 ---
 
